@@ -1,4 +1,4 @@
-package PracticingSkillsBeginner;
+package PracticingSkills;
 
 import java.util.Scanner;
 

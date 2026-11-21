@@ -1,6 +1,4 @@
-package PracticingSkillsBeginner;
-
-import java.awt.desktop.ScreenSleepEvent;
+package PracticingSkills;
 
 public class PracticingOperators {
     public static void main(String[] args) {
