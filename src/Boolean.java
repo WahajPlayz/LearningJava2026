@@ -102,6 +102,12 @@ public class Boolean {
         int euGTAage = 18;
         int usGTAage = 17;
 
+
+
+        System.out.println("Is Tommy Adrien? enter true or false?");
+
+        boolean IsTommyConfirmedToBeAdrien = scanner.nextBoolean();
+
         boolean canPersonGetGTA = (isInUE && ageGTA >= euGTAage) || (!isInUE && ageGTA >= usGTAage);
 
         System.out.println("Can you get GTA 6: " + canPersonGetGTA);
