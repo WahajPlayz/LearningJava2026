@@ -1,0 +1,23 @@
+import java.util.Scanner;
+
+public class AdvanceCalulator{
+    public static void main(String[] args){
+        System.out.println("Calulator Type in / Addition = + / Subtraction = - / Multiplying = * / Dividing = \"/\"");
+
+
+        Scanner scanner = new Scanner(System.in);
+        String Variable = scanner.nextLine();
+        if (Variable.equals("+")){
+            System.out.println("Enter an integer to add on to the other Interger : First Interger you are typing in");
+            int Number1 = scanner.nextInt();
+            System.out.println("Enter the second Interger please");
+            int Number2 = scanner.nextInt();
+            int Equal = Number1 + Number2;
+
+            System.out.println("The Answer is: " + Equal);
+        }
+        else{
+            System.out.println("Error Cant detect");
+        }
+    }
+}
