@@ -4,11 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ca9a00a5-25b8-4d12-8ea6-4b79294aa386" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/AdvanceCalulator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+    <list default="true" id="ca9a00a5-25b8-4d12-8ea6-4b79294aa386" name="Changes" comment="Working on a Calulator">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -34,73 +31,73 @@
     &quot;assignee&quot;: &quot;WahajPlayz&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/WahajPlayz/LearningJava2026.git&quot;,
-    &quot;accountId&quot;: &quot;4483c184-b056-493c-9450-8066bbed1661&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/WahajPlayz/LearningJava2026.git",
+    "accountId": "d538ca1d-b48c-4bc5-bef7-5b9827ddb384"
   }
-}</component>
+}]]></component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000333951935199" />
-      <entry key="MS500" value="1.127387928226113" />
-      <entry key="S2" value="1.7899461068284022" />
-      <entry key="S5" value="2.8750229868195927" />
-      <entry key="S10" value="4.116009998195545" />
-      <entry key="S30" value="7.957274523495173" />
-      <entry key="S60" value="13.251519444067288" />
-      <entry key="M2" value="23.314067730394722" />
-      <entry key="M5" value="42.57833130253141" />
-      <entry key="M10" value="55.27513571745938" />
-      <entry key="M15" value="60.71626500382112" />
-      <entry key="M30" value="66.91887530864848" />
-      <entry key="H1" value="70.34161191259473" />
-      <entry key="H2" value="72.14028192312625" />
-      <entry key="H4" value="73.06237213029908" />
-      <entry key="D1" value="73.8426377767679" />
-      <entry key="W1" value="73.97749280949304" />
+      <entry key="MS100" value="1.0020720835967754" />
+      <entry key="MS500" value="1.5999059304780359" />
+      <entry key="S2" value="4.569439532241038" />
+      <entry key="S5" value="6.699222738473754" />
+      <entry key="S10" value="7.930040787993713" />
+      <entry key="S30" value="11.46218112203597" />
+      <entry key="S60" value="16.791313576449397" />
+      <entry key="M2" value="27.0234466750558" />
+      <entry key="M5" value="47.46516097766233" />
+      <entry key="M10" value="61.54600802138944" />
+      <entry key="M15" value="67.70275376437368" />
+      <entry key="M30" value="74.80085869117312" />
+      <entry key="H1" value="78.75177065918996" />
+      <entry key="H2" value="80.83724155874062" />
+      <entry key="H4" value="81.90876827200019" />
+      <entry key="D1" value="82.81674306160421" />
+      <entry key="W1" value="82.97378630100962" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="7.648768991797612E-122" />
-      <entry key="MS500" value="5.980235805562781E-25" />
-      <entry key="S2" value="8.793866432554416E-7" />
-      <entry key="S5" value="0.00379433622912592" />
-      <entry key="S10" value="0.06506781660787068" />
-      <entry key="S30" value="0.5476443137613715" />
-      <entry key="S60" value="1.0263926815681972" />
-      <entry key="M2" value="1.5023711973705254" />
-      <entry key="M5" value="2.112070061277246" />
-      <entry key="M10" value="2.4749263052005417" />
-      <entry key="M15" value="2.628044601135196" />
-      <entry key="M30" value="2.8018894438008135" />
-      <entry key="H1" value="2.8976669648342908" />
-      <entry key="H2" value="2.947981242407973" />
-      <entry key="H4" value="2.9737733127937047" />
-      <entry key="D1" value="2.9955983360337393" />
-      <entry key="W1" value="2.9993704378690498" />
+      <entry key="MS100" value="1.279765883073913E-252" />
+      <entry key="MS500" value="4.182405197971394E-51" />
+      <entry key="S2" value="2.543061213696914E-13" />
+      <entry key="S5" value="9.196161556117264E-6" />
+      <entry key="S10" value="0.0032033295777819763" />
+      <entry key="S30" value="0.20071371344959651" />
+      <entry key="S60" value="0.6213735724435784" />
+      <entry key="M2" value="1.168952501779041" />
+      <entry key="M5" value="1.910364181890875" />
+      <entry key="M10" value="2.3537817694916496" />
+      <entry key="M15" value="2.541569637242088" />
+      <entry key="M30" value="2.755406230328373" />
+      <entry key="H1" value="2.873530360874513" />
+      <entry key="H2" value="2.935677715161088" />
+      <entry key="H4" value="2.9675612386424914" />
+      <entry key="D1" value="2.9945544828290145" />
+      <entry key="W1" value="2.999221105903305" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.915488520441956E-4" />
-      <entry key="MS500" value="0.18234622617698046" />
-      <entry key="S2" value="1.0068653067274702" />
-      <entry key="S5" value="2.3422486902991677" />
-      <entry key="S10" value="3.817586722334903" />
-      <entry key="S30" value="8.269198484697027" />
-      <entry key="S60" value="14.070171326191097" />
-      <entry key="M2" value="24.63471490386857" />
-      <entry key="M5" value="44.56633633059658" />
-      <entry key="M10" value="57.67235345239977" />
-      <entry key="M15" value="63.288138233991425" />
-      <entry key="M30" value="69.6902220089613" />
-      <entry key="H1" value="73.2233357230601" />
-      <entry key="H2" value="75.08011586416218" />
-      <entry key="H4" value="76.03202684969483" />
-      <entry key="D1" value="76.83754335076416" />
-      <entry key="W1" value="76.97676412518372" />
+      <entry key="MS100" value="0.948004653139172" />
+      <entry key="MS500" value="1.581706612964807" />
+      <entry key="S2" value="4.553378597748889" />
+      <entry key="S5" value="6.687327986464215" />
+      <entry key="S10" value="7.9089400381079935" />
+      <entry key="S30" value="11.574063292586514" />
+      <entry key="S60" value="17.28566020565992" />
+      <entry key="M2" value="28.05036322144062" />
+      <entry key="M5" value="49.26304922258025" />
+      <entry key="M10" value="63.82575486174251" />
+      <entry key="M15" value="70.18991350185402" />
+      <entry key="M30" value="77.52618541616894" />
+      <entry key="H1" value="81.60946892219481" />
+      <entry key="H2" value="83.76479510019388" />
+      <entry key="H4" value="84.87221408229226" />
+      <entry key="D1" value="85.81060411727213" />
+      <entry key="W1" value="85.97290816016341" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -114,37 +111,36 @@
   <component name="ProjectViewState">
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.AdvanceCalulator.executor": "Run",
-    "Application.AttemptOnMakingCalculator.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "junie.onboarding.icon.badge.shown": "true",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "project.propCompiler",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.AdvanceCalulator.executor&quot;: &quot;Run&quot;,
+    &quot;Application.AttemptOnMakingCalculator.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propCompiler&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
       </set>
     </attachedChunks>
   </component>
@@ -160,6 +156,10 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Working on a Calulator" />
+    <option name="LAST_COMMIT_MESSAGE" value="Working on a Calulator" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
