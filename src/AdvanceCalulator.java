@@ -40,7 +40,7 @@ public class AdvanceCalulator{
             System.out.println("The Answer is: " + Equal);
         }
         else{
-            System.out.println("Error Cant detect");
+            System.out.println("Error, Invalid Input");
         }
     }
 }
