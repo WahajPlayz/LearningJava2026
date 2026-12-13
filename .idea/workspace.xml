@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ca9a00a5-25b8-4d12-8ea6-4b79294aa386" name="Changes" comment="Working on a Calulator">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="ca9a00a5-25b8-4d12-8ea6-4b79294aa386" name="Changes" comment="Changed the error message on the Calulator">
+      <change beforePath="$PROJECT_DIR$/src/AdvanceCalulator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/AdvanceCalulator.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -13,7 +13,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="24" />
+    <option name="cachedIndexableFilesCount" value="48" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -34,7 +34,7 @@
   <component name="GithubPullRequestsUISettings"><![CDATA[{
   "selectedUrlAndAccountId": {
     "url": "https://github.com/WahajPlayz/LearningJava2026.git",
-    "accountId": "d538ca1d-b48c-4bc5-bef7-5b9827ddb384"
+    "accountId": "4483c184-b056-493c-9450-8066bbed1661"
   }
 }]]></component>
   <component name="McpProjectServerCommands">
@@ -43,61 +43,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0020720835967754" />
-      <entry key="MS500" value="1.5999059304780359" />
-      <entry key="S2" value="4.569439532241038" />
-      <entry key="S5" value="6.699222738473754" />
-      <entry key="S10" value="7.930040787993713" />
-      <entry key="S30" value="11.46218112203597" />
-      <entry key="S60" value="16.791313576449397" />
-      <entry key="M2" value="27.0234466750558" />
-      <entry key="M5" value="47.46516097766233" />
-      <entry key="M10" value="61.54600802138944" />
-      <entry key="M15" value="67.70275376437368" />
-      <entry key="M30" value="74.80085869117312" />
-      <entry key="H1" value="78.75177065918996" />
-      <entry key="H2" value="80.83724155874062" />
-      <entry key="H4" value="81.90876827200019" />
-      <entry key="D1" value="82.81674306160421" />
-      <entry key="W1" value="82.97378630100962" />
+      <entry key="MS100" value="1.000042378911742" />
+      <entry key="MS500" value="1.2469789963653928" />
+      <entry key="S2" value="3.9800607459872572" />
+      <entry key="S5" value="6.945602569161004" />
+      <entry key="S10" value="8.82578254991585" />
+      <entry key="S30" value="14.056317618315976" />
+      <entry key="S60" value="21.412904102959928" />
+      <entry key="M2" value="35.41027493697261" />
+      <entry key="M5" value="66.93353896008063" />
+      <entry key="M10" value="93.19718842939426" />
+      <entry key="M15" value="105.9507489680844" />
+      <entry key="M30" value="121.61948139501636" />
+      <entry key="H1" value="130.78748097440155" />
+      <entry key="H2" value="135.75503059724414" />
+      <entry key="H4" value="138.34176040788472" />
+      <entry key="D1" value="140.55189975855976" />
+      <entry key="W1" value="140.93586050343376" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.279765883073913E-252" />
-      <entry key="MS500" value="4.182405197971394E-51" />
-      <entry key="S2" value="2.543061213696914E-13" />
-      <entry key="S5" value="9.196161556117264E-6" />
-      <entry key="S10" value="0.0032033295777819763" />
-      <entry key="S30" value="0.20071371344959651" />
-      <entry key="S60" value="0.6213735724435784" />
-      <entry key="M2" value="1.168952501779041" />
-      <entry key="M5" value="1.910364181890875" />
-      <entry key="M10" value="2.3537817694916496" />
-      <entry key="M15" value="2.541569637242088" />
-      <entry key="M30" value="2.755406230328373" />
-      <entry key="H1" value="2.873530360874513" />
-      <entry key="H2" value="2.935677715161088" />
-      <entry key="H4" value="2.9675612386424914" />
-      <entry key="D1" value="2.9945544828290145" />
-      <entry key="W1" value="2.999221105903305" />
+      <entry key="MS100" value="7.883061971557591E-212" />
+      <entry key="MS500" value="6.016431662534225E-43" />
+      <entry key="S2" value="2.785061226089629E-11" />
+      <entry key="S5" value="5.9969981238564714E-5" />
+      <entry key="S10" value="0.007745429472179139" />
+      <entry key="S30" value="0.2106079084264368" />
+      <entry key="S60" value="0.606661249413498" />
+      <entry key="M2" value="1.3883336342735835" />
+      <entry key="M5" value="2.9547923769892095" />
+      <entry key="M10" value="4.099009608345971" />
+      <entry key="M15" value="4.6237725838576065" />
+      <entry key="M30" value="5.2491594038622935" />
+      <entry key="H1" value="5.607089209781634" />
+      <entry key="H2" value="5.798919872764296" />
+      <entry key="H4" value="5.898270441931119" />
+      <entry key="D1" value="5.982876950595866" />
+      <entry key="W1" value="5.997549694158694" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.948004653139172" />
-      <entry key="MS500" value="1.581706612964807" />
-      <entry key="S2" value="4.553378597748889" />
-      <entry key="S5" value="6.687327986464215" />
-      <entry key="S10" value="7.9089400381079935" />
-      <entry key="S30" value="11.574063292586514" />
-      <entry key="S60" value="17.28566020565992" />
-      <entry key="M2" value="28.05036322144062" />
-      <entry key="M5" value="49.26304922258025" />
-      <entry key="M10" value="63.82575486174251" />
-      <entry key="M15" value="70.18991350185402" />
-      <entry key="M30" value="77.52618541616894" />
-      <entry key="H1" value="81.60946892219481" />
-      <entry key="H2" value="83.76479510019388" />
-      <entry key="H4" value="84.87221408229226" />
-      <entry key="D1" value="85.81060411727213" />
-      <entry key="W1" value="85.97290816016341" />
+      <entry key="MS100" value="0.9526780940759288" />
+      <entry key="MS500" value="1.2348270528808245" />
+      <entry key="S2" value="3.9701622571363777" />
+      <entry key="S5" value="6.938535109929836" />
+      <entry key="S10" value="8.828429585760022" />
+      <entry key="S30" value="14.256197269609752" />
+      <entry key="S60" value="21.9861698968573" />
+      <entry key="M2" value="36.727178014517" />
+      <entry key="M5" value="69.79276608452552" />
+      <entry key="M10" value="97.21829148632933" />
+      <entry key="M15" value="110.51271249963064" />
+      <entry key="M30" value="126.83165353241763" />
+      <entry key="H1" value="136.37429500389518" />
+      <entry key="H2" value="141.5433301400516" />
+      <entry key="H4" value="144.23459499769365" />
+      <entry key="D1" value="146.53385283622444" />
+      <entry key="W1" value="146.93327777157197" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -140,7 +140,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
       </set>
     </attachedChunks>
   </component>
@@ -159,7 +160,9 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Working on a Calulator" />
-    <option name="LAST_COMMIT_MESSAGE" value="Working on a Calulator" />
+    <MESSAGE value="Finished the AdvanceCalulator System May add more later on" />
+    <MESSAGE value="Changed the error message on the Calulator" />
+    <option name="LAST_COMMIT_MESSAGE" value="Changed the error message on the Calulator" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
